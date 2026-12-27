@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Clon.Cli/Clon.Cli.csproj" />
+  <Project Path="Clon.Daemon/Clon.Daemon.csproj" />
+</Solution>
